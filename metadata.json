@@ -1,0 +1,6 @@
+{
+  "name": "Audio-to-MIDI & AI Drum Mixer",
+  "description": "End-to-end Audio-to-MIDI transcription and AI drum accompaniment mixer.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

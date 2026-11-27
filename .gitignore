@@ -1,0 +1,13 @@
+# Python / Backend
+.venv/
+__pycache__/
+*.pyc
+backend/stems/
+backend/*.wav
+backend/*.mp3
+backend/*.mid
+
+# Frontend
+node_modules/
+dist/
+.env
